@@ -50,6 +50,26 @@ input[type=range]{accent-color:var(--gold);width:min(240px,100%)}
 .foot{display:flex;justify-content:space-between;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid #f4efd914}
 @keyframes pulse{to{box-shadow:0 0 0 4px #d9a93b55}}
 @media (max-width:560px){.nm{min-width:0;width:100%}.chips{justify-content:flex-start}}
+body.intitle .game{display:none!important}
+body.paused .game,body.paused .joy,body.paused .tbs,body.paused .tops{display:none!important}
+.tops{position:fixed;top:14px;right:14px;display:flex;gap:8px;z-index:8}
+.tb{border:2px solid var(--gold);background:#15361fdd;color:var(--cream);border-radius:12px;padding:9px 12px;font:700 14px Comfortaa,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none;box-shadow:0 3px 10px #0008;cursor:pointer}
+.tb.on{background:var(--gold);color:#1b1404}
+.tbs{position:fixed;right:12px;bottom:16px;display:grid;grid-template-columns:repeat(3,72px);gap:10px;z-index:8}
+.tbs .tb{width:72px;height:72px;border-radius:50%;padding:0}
+.joy{position:fixed;left:16px;bottom:18px;width:150px;height:150px;border-radius:50%;background:#0c2416aa;border:2px solid #d9a93b99;z-index:8;touch-action:none}
+.knob{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f2d27a,#d9a93b);box-shadow:0 2px 10px #000a;pointer-events:none}
+body.touch #hint{top:70px;bottom:auto;font-size:13px}
+.panel{position:fixed;inset:0;z-index:27;background:#03100899;display:flex;align-items:center;justify-content:center;padding:14px}
+.panel .card{width:min(420px,100%);max-height:90vh;overflow:auto;background:var(--g1);border:2px solid #d9a93b88;border-radius:18px;padding:18px;box-shadow:0 12px 40px #000c}
+.ph{display:flex;align-items:center;justify-content:space-between}
+.ph h2{margin:0;font-size:26px;color:var(--gold2)}
+.panel .x{font-size:28px}
+.prow{display:flex;justify-content:space-between;padding:9px 0;border-top:1px solid #f4efd914;font-size:16px}
+.prow b{color:var(--gold2)}
+.hintp{font-size:13px;opacity:.85;line-height:1.5}
+.mapc{display:block;margin:6px auto;width:min(360px,100%);height:auto;border-radius:12px;border:2px solid #d9a93b88}
+.panel .main{width:100%;margin-top:10px}
 </style></head><body>
 <div id="load"><b>Castaway Island</b><div id="lbox"><i id="lbar"></i></div><small id="ltxt">Starting up</small></div>
 <div id="title"><h1>Castaway Island</h1><p>Survive the island. Every control is yours to change in Settings, and any key or mouse button can do any job.</p><button class="main" id="play">Play</button></div>
